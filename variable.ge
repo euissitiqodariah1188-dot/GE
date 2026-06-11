@@ -1,0 +1,8 @@
+ge.main[] {
+    ge.int umur = 25
+    ge.int tahun = 2025
+    ge.int hasil = umur + tahun
+    ge.outprint(umur)
+    ge.outprint(tahun)
+    ge.outprint(hasil)
+}
