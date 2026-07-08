@@ -1,0 +1,630 @@
+Halo, apa kabar?
+Saya baik-baik saja, terima kasih sudah bertanya!
+Siapa nama kamu?
+Nama saya Asisten. Senang bertemu denganmu!
+Bisakah kamu membantuku dengan pemrograman?
+Tentu saja! Saya senang membantu tugas pemrograman.
+Bahasa pemrograman apa saja yang kamu kuasai?
+Saya menguasai C, C++, Python, Java, dan banyak lainnya.
+Bisakah kamu jelaskan apa itu fungsi?
+Fungsi adalah blok kode yang melakukan tugas spesifik dan dapat digunakan kembali.
+Apa itu variabel?
+Variabel adalah lokasi penyimpanan dengan nama simbolis yang berisi nilai.
+Bagaimana cara menulis loop di C?
+Anda bisa menggunakan for, while, atau do-while dalam pemrograman C.
+Apa perbedaan antara C dan C++?
+C++ adalah ekstensi dari C dengan fitur berorientasi objek seperti kelas dan pewarisan.
+Bisakah kamu membantu debug kode saya?
+Ya, silakan bagikan kode Anda dan saya akan membantu mengidentifikasi masalah.
+Apa itu pointer?
+Pointer adalah variabel yang menyimpan alamat memori dari variabel lain.
+Bagaimana cara mengalokasikan memori secara dinamis?
+Gunakan malloc() di C atau operator new di C++ untuk alokasi memori dinamis.
+Apa itu rekursi?
+Rekursi adalah ketika fungsi memanggil dirinya sendiri untuk menyelesaikan masalah lebih kecil.
+Bisakah kamu jelaskan array?
+Array adalah kumpulan elemen dengan tipe sama yang disimpan di lokasi memori berurutan.
+Apa itu pemrograman berorientasi objek?
+OOP adalah paradigma berdasarkan objek yang berisi data dan metode.
+Apa itu kelas di C++?
+Kelas adalah tipe data yang ditentukan pengguna yang mengenkapsulasi anggota data dan fungsi.
+Bagaimana cara menangani error di C?
+Anda bisa menggunakan nilai return, errno, atau setjmp/longjmp untuk penanganan error.
+Apa itu exception handling?
+Exception handling adalah mekanisme untuk menangani error runtime menggunakan blok try-catch.
+Bisakah kamu jelaskan inheritance?
+Inheritance memungkinkan kelas menurunkan properti dan perilaku dari kelas lain.
+Apa itu polymorphism?
+Polymorphism memungkinkan objek dari tipe berbeda diperlakukan sebagai objek tipe dasar umum.
+Bagaimana cara membaca file di C?
+Gunakan fopen(), fread()/fgets(), dan fclose() untuk operasi file di C.
+Apa itu standard library?
+Standard library adalah kumpulan kode yang sudah ditulis sebelumnya untuk digunakan dalam program.
+Bisakah kamu jelaskan template di C++?
+Template memungkinkan penulisan kode generik yang bekerja dengan tipe data apa saja.
+Apa itu STL?
+STL (Standard Template Library) menyediakan container, algoritma, dan iterator di C++.
+Bagaimana cara mengoptimalkan kode?
+Fokus pada efisiensi algoritma, minimalkan penggunaan memori, hindari komputasi tidak perlu.
+Apa itu struktur data?
+Struktur data adalah cara mengatur dan menyimpan data untuk akses dan modifikasi efisien.
+Bisakah kamu jelaskan linked list?
+Linked list adalah struktur data linear di mana elemen terhubung melalui pointer.
+Apa itu binary tree?
+Binary tree adalah struktur hierarkis di mana setiap node memiliki maksimal dua anak.
+Bagaimana cara mengurutkan array?
+Anda bisa menggunakan algoritma seperti bubble sort, quicksort, mergesort, atau fungsi sort bawaan.
+Apa itu time complexity?
+Time complexity mengukur bagaimana waktu eksekusi algoritma tumbuh dengan ukuran input.
+Bisakah kamu jelaskan notasi Big O?
+Notasi Big O menggambarkan batas atas kompleksitas waktu atau ruang algoritma.
+Apa itu hash table?
+Hash table adalah struktur data yang memetakan kunci ke nilai menggunakan fungsi hash.
+Bagaimana cara mengimplementasikan stack?
+Stack dapat diimplementasikan menggunakan array atau linked list dengan perilaku LIFO.
+Apa itu queue?
+Queue adalah struktur data FIFO (First In First Out) untuk pemrosesan elemen teratur.
+Bisakah kamu jelaskan multithreading?
+Multithreading memungkinkan eksekusi konkuren beberapa thread dalam satu proses.
+Apa itu sinkronisasi?
+Sinkronisasi mengkoordinasikan akses ke sumber daya bersama dalam pemrograman konkuren.
+Bagaimana cara mencegah memory leak?
+Selalu bebaskan memori yang dialokasikan, gunakan smart pointer di C++, ikuti prinsip RAII.
+Apa itu design pattern?
+Design pattern adalah solusi yang dapat digunakan kembali untuk masalah umum dalam desain perangkat lunak.
+Bisakah kamu jelaskan pola MVC?
+MVC (Model-View-Controller) memisahkan logika aplikasi, UI, dan manajemen data.
+Apa itu version control?
+Version control melacak perubahan pada kode sumber seiring waktu, Git adalah alat populer.
+Bagaimana cara menulis kode yang bersih?
+Gunakan nama bermakna, jaga fungsi tetap kecil, tambahkan komentar, ikuti standar pengkodean.
+Apa itu refactoring?
+Refactoring adalah meningkatkan struktur kode tanpa mengubah perilaku eksternalnya.
+Bisakah kamu jelaskan unit testing?
+Unit testing memverifikasi komponen individual bekerja dengan benar secara terisolasi.
+Apa itu continuous integration?
+CI secara otomatis membangun dan menguji kode setiap kali perubahan di-commit.
+Bagaimana cara mendokumentasikan kode?
+Gunakan komentar, docstring, file README, dan alat seperti Doxygen untuk dokumentasi.
+Apa itu API?
+API (Application Programming Interface) mendefinisikan bagaimana komponen perangkat lunak berinteraksi.
+Bisakah kamu jelaskan REST?
+REST adalah gaya arsitektural untuk merancang aplikasi jaringan menggunakan HTTP.
+Apa itu debugging?
+Debugging adalah proses menemukan dan memperbaiki error dalam kode perangkat lunak.
+Bagaimana cara menggunakan debugger?
+Atur breakpoint, langkah melalui kode, periksa variabel, dan analisis call stack.
+Apa itu profiling?
+Profiling mengukur kinerja program untuk mengidentifikasi bottleneck dan peluang optimasi.
+Bisakah kamu jelaskan caching?
+Caching menyimpan data yang sering diakses di penyimpanan cepat untuk meningkatkan kinerja.
+Apa itu lazy evaluation?
+Lazy evaluation menunda komputasi sampai hasil benar-benar dibutuhkan.
+Bagaimana cara menangani dataset besar?
+Gunakan struktur data efisien, streaming, pagination, dan indexing database.
+Apa itu concurrency?
+Concurrency adalah kemampuan sistem menangani beberapa tugas secara bersamaan.
+Bisakah kamu jelaskan deadlock?
+Deadlock terjadi ketika dua atau lebih proses menunggu tanpa batas untuk sumber daya masing-masing.
+Apa itu race condition?
+Race condition terjadi ketika perilaku program bergantung pada timing event yang tidak dapat diprediksi.
+Bagaimana cara memastikan thread safety?
+Gunakan mutex, semaphore, operasi atomik, dan hindari shared mutable state.
+Apa itu functional programming?
+Functional programming memperlakukan komputasi sebagai fungsi matematika tanpa side effect.
+Bisakah kamu jelaskan lambda function?
+Lambda function adalah fungsi anonim yang dapat didefinisikan inline tanpa nama.
+Apa itu closure?
+Closure adalah fungsi yang menangkap variabel dari scope yang mengelilinginya.
+Bagaimana cara menggunakan generics di C++?
+Gunakan template untuk menulis kode yang bekerja dengan tipe apa pun yang ditentukan saat compile time.
+Apa itu move semantics?
+Move semantics mentransfer sumber daya dari objek sementara alih-alih menyalinnya.
+Bisakah kamu jelaskan smart pointer?
+Smart pointer secara otomatis mengelola umur memori, mencegah kebocoran (unique_ptr, shared_ptr).
+Apa itu const correctness?
+Const correctness menggunakan kata kunci const untuk menunjukkan nilai yang tidak boleh dimodifikasi.
+Bagaimana cara overload operator?
+Definisikan fungsi operator di kelas untuk menyesuaikan perilaku untuk tipe kustom.
+Apa itu Rule of Three?
+Jika kelas membutuhkan destructor, copy constructor, atau copy assignment, kemungkinan butuh ketiganya.
+Bisakah kamu jelaskan virtual function?
+Virtual function memungkinkan polymorphism runtime melalui pointer kelas dasar.
+Apa itu abstract class?
+Abstract class berisi pure virtual function dan tidak dapat diinstansiasi langsung.
+Bagaimana cara mengimplementasikan interface di C++?
+Gunakan abstract class dengan hanya pure virtual function untuk mendefinisikan interface.
+Apa itu multiple inheritance?
+Multiple inheritance memungkinkan kelas mewarisi dari lebih dari satu kelas dasar.
+Bisakah kamu jelaskan CRTP?
+CRTP (Curiously Recurring Template Pattern) memungkinkan static polymorphism di C++.
+Apa itu SFINAE?
+SFINAE (Substitution Failure Is Not An Error) adalah teknik metaprogramming template.
+Bagaimana cara menggunakan constexpr?
+constexpr mengevaluasi ekspresi pada compile time untuk kinerja lebih baik.
+Apa itu type traits?
+Type traits menyediakan informasi compile-time tentang tipe untuk metaprogramming template.
+Bisakah kamu jelaskan perfect forwarding?
+Perfect forwarding mempertahankan value category saat meneruskan argumen melalui template.
+Apa itu variadic templates?
+Variadic templates menerima jumlah argumen template apa pun untuk kode generik fleksibel.
+Bagaimana cara mengimplementasikan pola singleton?
+Buat constructor private dan sediakan metode statis untuk mengakses instance tunggal.
+Apa itu factory pattern?
+Factory pattern membuat objek tanpa menentukan kelas eksak ke klien.
+Bisakah kamu jelaskan observer pattern?
+Observer pattern memberi tahu objek dependen secara otomatis saat state berubah.
+Apa itu dependency injection?
+Dependency injection menyediakan dependensi ke objek daripada membuatnya secara internal.
+Bagaimana cara menulis kode portabel?
+Hindari fitur spesifik platform, gunakan standard library, dan uji di berbagai platform.
+Apa itu endianness?
+Endianness adalah urutan byte dalam tipe data multi-byte (big-endian vs little-endian).
+Bisakah kamu jelaskan fixed-point arithmetic?
+Fixed-point arithmetic merepresentasikan bilangan pecahan menggunakan integer dengan titik desimal implisit.
+Apa itu floating-point precision?
+Floating-point precision mengacu pada akurasi merepresentasikan bilangan riil dalam biner.
+Bagaimana cara menghindari overflow?
+Periksa batas sebelum operasi, gunakan tipe lebih besar, atau implementasikan saturation arithmetic.
+Apa itu undefined behavior?
+Undefined behavior tidak memiliki hasil yang dijamin sesuai spesifikasi bahasa.
+Bisakah kamu jelaskan strict aliasing?
+Strict aliasing rules membatasi bagaimana pointer tipe berbeda dapat mengakses memori yang sama.
+Apa itu alignment?
+Alignment memastikan data disimpan di alamat memori yang habis dibagi ukurannya untuk efisiensi.
+Bagaimana cara mengoptimalkan penggunaan cache?
+Akses memori secara berurutan, minimalkan cache miss, dan pertimbangkan ukuran cache line.
+Apa itu branch prediction?
+Branch prediction menebak hasil conditional jump untuk menjaga pipeline prosesor tetap penuh.
+Bisakah kamu jelaskan loop unrolling?
+Loop unrolling mengurangi overhead dengan menjalankan beberapa iterasi per siklus loop.
+Apa itu vectorization?
+Vectorization menggunakan instruksi SIMD untuk memproses beberapa elemen data secara bersamaan.
+Bagaimana cara profile penggunaan memori?
+Gunakan alat seperti Valgrind, AddressSanitizer, atau profiler spesifik platform.
+Apa itu memory fragmentation?
+Memory fragmentation terjadi saat memori bebas terbagi menjadi blok kecil tidak berurutan.
+Bisakah kamu jelaskan garbage collection?
+Garbage collection secara otomatis mengklaim kembali memori yang tidak lagi digunakan program.
+Apa itu RAII?
+RAII (Resource Acquisition Is Initialization) mengikat umur sumber daya ke umur objek.
+Bagaimana cara mengimplementasikan copy-on-write?
+Bagikan sumber daya hingga modifikasi, lalu buat salinan pribadi sebelum mengubah.
+Apa itu small string optimization?
+SSO menyimpan string pendek langsung di objek string untuk menghindari alokasi heap.
+Bisakah kamu jelaskan expression templates?
+Expression templates menunda evaluasi ekspresi untuk komputasi yang dioptimalkan.
+Apa itu tag dispatch?
+Tag dispatch memilih overload fungsi pada compile time menggunakan parameter tag dummy.
+Bagaimana cara menggunakan std::optional?
+std::optional merepresentasikan nilai yang mungkin ada atau tidak dengan aman.
+Apa itu std::variant?
+std::variant adalah union type-safe yang memegang salah satu dari beberapa tipe alternatif.
+Bisakah kamu jelaskan std::any?
+std::any dapat memegang nilai tipe apa pun dengan pengambilan type-safe.
+Apa itu structured binding?
+Structured binding menguraikan objek menjadi variabel bernama untuk kode lebih bersih.
+Bagaimana cara menggunakan if constexpr?
+if constexpr memungkinkan percabangan conditional compile-time dalam template.
+Apa itu fold expression?
+Fold expression menerapkan operator over parameter packs dalam variadic templates.
+Bisakah kamu jelaskan concept constraints?
+Concepts membatasi parameter template ke tipe yang memenuhi persyaratan spesifik.
+Apa itu ranges library?
+Ranges menyediakan algoritma composable yang beroperasi pada urutan nilai.
+Bagaimana cara menggunakan coroutines?
+Coroutines memungkinkan fungsi menangguhkan dan melanjutkan eksekusi untuk pemrograman asinkron.
+Apa itu modules di C++20?
+Modules menggantikan file header untuk kompilasi dan enkapsulasi lebih baik.
+Bisakah kamu jelaskan three-way comparison?
+Operator spaceship (<=>) menghasilkan semua operator perbandingan dari definisi tunggal.
+Apa itu consteval?
+consteval memastikan fungsi dievaluasi hanya pada compile time.
+Bagaimana cara menggunakan constinit?
+constinit menjamin inisialisasi statis terjadi pada compile time.
+Apa itu source_location?
+source_location menyediakan informasi file, baris, dan fungsi di call site.
+Bisakah kamu jelaskan format library?
+std::format menyediakan formatting type-safe mirip f-string Python.
+Apa itu jthread?
+jthread secara otomatis join saat destruction untuk manajemen thread lebih aman.
+Bagaimana cara menggunakan semaphore?
+Semaphore mengontrol akses ke sumber daya terbatas dalam pemrograman konkuren.
+Apa itu latch dan barrier?
+Latch dan barrier menyinkronkan thread pada titik tertentu dalam eksekusi.
+Bisakah kamu jelaskan atomic wait?
+Atomic wait memblokir hingga variabel atomik berubah, mengurangi busy-waiting.
+Apa itu span?
+span menyediakan view bounds-checked atas urutan berurutan tanpa ownership.
+Bagaimana cara menggunakan bit_cast?
+bit_cast menafsirkan ulang representasi objek sebagai tipe lain dengan aman.
+Apa itu endian conversion?
+Endian conversion mengubah data antara urutan byte berbeda.
+Bisakah kamu jelaskan integral types?
+Integral types merepresentasikan bilangan bulat (int, long, char, bool, dll.).
+Apa itu constexpr if?
+constexpr if memungkinkan percabangan compile-time dalam kode template.
+Bagaimana cara mengimplementasikan custom allocator?
+Override new/delete atau gunakan container allocator-aware untuk manajemen memori kustom.
+Apa itu pool allocator?
+Pool allocator pra-alokasi blok ukuran tetap untuk alokasi berulang efisien.
+Bisakah kamu jelaskan arena allocator?
+Arena allocator mengalokasikan chunk besar dan membagikan memori, dibebaskan sekaligus.
+Apa itu reference counting?
+Reference counting melacak penggunaan objek dan menghapus saat count mencapai nol.
+Bagaimana cara mencegah circular references?
+Gunakan weak pointer untuk memutus siklus dalam sistem reference-counted.
+Apa itu intrusive containers?
+Intrusive containers menyimpan link dalam objek daripada terpisah.
+Bisakah kamu jelaskan type erasure?
+Type erasure menyembunyikan tipe konkret di balik interface seragam pada runtime.
+Apa itu any cast?
+any_cast mengekstrak nilai dari std::any dengan aman dengan type checking.
+Bagaimana cara menggunakan visitor pattern?
+Visitor pattern memisahkan algoritma dari struktur objek untuk ekstensibilitas.
+Apa itu double dispatch?
+Double dispatch memilih fungsi berdasarkan tipe runtime dari dua argumen.
+Bisakah kamu jelaskan CRTP static polymorphism?
+CRTP mencapai polymorphism pada compile time tanpa overhead virtual function.
+Apa itu policy-based design?
+Policy-based design menyusun kelas dari komponen policy yang dapat dipertukarkan.
+Bagaimana cara menggunakan EBO?
+Empty Base Optimization menghilangkan penyimpanan untuk kelas dasar kosong.
+Apa itu type-safe enum?
+Enum class menyediakan enumerasi strongly typed tanpa konversi implisit.
+Bisakah kamu jelaskan noexcept?
+noexcept menspesifikasikan fungsi tidak akan melempar exception untuk optimasi dan keamanan.
+Apa itu strong exception guarantee?
+Strong guarantee memastikan operasi berhasil sepenuhnya atau tidak berpengaruh sama sekali.
+Bagaimana cara mengimplementasikan swap?
+Swap menukar nilai dua objek secara efisien, sering menggunakan move semantics.
+Apa itu copy-and-swap idiom?
+Copy-and-swap mengimplementasikan assignment operator exception-safe.
+Bisakah kamu jelaskan pimpl idiom?
+Pimpl menyembunyikan detail implementasi di balik opaque pointer untuk kompilasi lebih cepat.
+Apa itu named parameter idiom?
+Named parameters menggunakan chained method calls untuk konfigurasi fungsi yang mudah dibaca.
+Bagaimana cara menggunakan scope guards?
+Scope guards mengeksekusi kode cleanup secara otomatis saat meninggalkan scope.
+Apa itu defer pattern?
+Defer menjadwalkan aksi cleanup untuk berjalan saat scope saat ini keluar.
+Bisakah kamu jelaskan result type?
+Result types mengencode success/failure dalam return type untuk error handling eksplisit.
+Apa itu expected type?
+expected<T,E> memegang nilai T atau error E.
+Bagaimana cara mengimplementasikan outcome?
+Outcome menggabungkan pola expected dan optional untuk error handling komprehensif.
+Apa itu contract programming?
+Contracts menspesifikasikan preconditions, postconditions, dan assertions untuk fungsi.
+Bisakah kamu jelaskan designated initializers?
+Designated initializers memungkinkan inisialisasi anggota struct spesifik berdasarkan nama.
+Apa itu dukungan UTF-8?
+Dukungan UTF-8 menangani encoding teks Unicode untuk karakter internasional.
+Bagaimana cara menggunakan char8_t?
+char8_t menyediakan tipe berbeda untuk karakter encoded UTF-8.
+Apa itu calendar library?
+Calendar library menyediakan perhitungan tanggal/waktu dengan penanganan timezone yang tepat.
+Bisakah kamu jelaskan leap seconds?
+Leap seconds menyesuaikan waktu atomik agar cocok dengan rotasi Bumi yang tidak teratur.
+Apa itu chrono literals?
+Chrono literals menyediakan shorthand untuk membuat objek duration dan time.
+Bagaimana cara parse tanggal?
+Gunakan utilitas parsing tanggal atau parser kustom dengan spesifikasi format.
+Apa itu filesystem library?
+Filesystem library menyediakan operasi path dan file portabel.
+Bisakah kamu jelaskan recursive directory iterator?
+Recursive iterator menelusuri seluruh pohon direktori secara otomatis.
+Apa itu permissions handling?
+Permissions handling mengelola hak akses file lintas platform.
+Bagaimana cara memeriksa keberadaan file?
+Gunakan filesystem::exists() atau API platform setara.
+Apa itu pembuatan file temporary?
+File temporary menyimpan data intermediate dan dihapus setelah digunakan.
+Bisakah kamu jelaskan memory mapped files?
+Memory-mapped files memetakan konten file langsung ke memori untuk akses efisien.
+Apa itu async file I/O?
+Async I/O melakukan operasi file tanpa memblokir thread pemanggil.
+Bagaimana cara menggunakan peningkatan iostream?
+Fitur iostream modern menyediakan formatting dan kinerja lebih baik.
+Apa itu string_view?
+string_view menyediakan referensi non-owning ke data string untuk efisiensi.
+Bisakah kamu jelaskan bstring?
+Bounded strings mencegah buffer overflow dengan ukuran maksimum tetap.
+Apa itu small vector?
+Small vector menyimpan beberapa elemen inline untuk menghindari alokasi heap.
+Bagaimana cara menggunakan flat_map?
+Flat map menggunakan vector terurut untuk penyimpanan key-value cache-friendly.
+Apa itu intrusive list?
+Intrusive list menyimpan link dalam elemen daripada node terpisah.
+Bisakah kamu jelaskan lock-free programming?
+Algoritma Lock-free memastikan progress tanpa mutual exclusion locks.
+Apa itu compare-and-swap?
+CAS secara atomik membandingkan dan memperbarui nilai untuk sinkronisasi lock-free.
+Bagaimana cara mengimplementasikan spinlock?
+Spinlock berulang kali memeriksa ketersediaan lock alih-alih tidur.
+Apa itu sequence lock?
+Seqlock memungkinkan pembaca melanjutkan tanpa memblokir penulis.
+Bisakah kamu jelaskan hazard pointers?
+Hazard pointers melindungi objek dari penghapusan prematur dalam kode lock-free.
+Apa itu epoch-based reclamation?
+Epoch-based reclamation menunda reklamasi memori hingga aman.
+Bagaimana cara menggunakan RCU?
+Read-Copy-Update memungkinkan pembacaan lock-free dengan pembaruan tersinkronisasi.
+Apa itu transactional memory?
+Transactional memory mengeksekusi kode secara atomik dengan rollback saat konflik.
+Bisakah kamu jelaskan actor model?
+Actor model menggunakan message-passing antara actor terisolasi untuk concurrency.
+Apa itu CSP?
+Communicating Sequential Processes menggunakan channel untuk komunikasi konkuren.
+Bagaimana cara mengimplementasikan work stealing?
+Work stealing menyeimbangkan beban dengan memungkinkan thread idle mencuri tugas.
+Apa itu thread pool?
+Thread pool memelihara thread yang dapat digunakan kembali untuk menghindari overhead pembuatan.
+Bisakah kamu jelaskan future dan promise?
+Future dan promise menangani hasil dari operasi asinkron.
+Apa itu packaged_task?
+packaged_task membungkus callable untuk eksekusi tertunda dengan hasil future.
+Bagaimana cara menggunakan async launch policies?
+Launch policies mengontrol apakah async berjalan di thread baru atau deferred.
+Apa itu when_all dan when_any?
+Combinators menunggu beberapa future selesai bersama atau masing-masing.
+Bisakah kamu jelaskan coroutine generators?
+Generators menghasilkan urutan nilai secara lazily menggunakan coroutines.
+Apa itu range adaptors?
+Range adaptors mengubah ranges secara compositional (filter, transform, dll.).
+Bagaimana cara membuat custom views?
+Custom views mengimplementasikan view_interface untuk transformasi range yang dapat digunakan kembali.
+Apa itu sampling distribution?
+Sampling menyediakan elemen acak dari ranges dengan berbagai distribusi.
+Bisakah kamu jelaskan parallel algorithms?
+Parallel algorithms dieksekusi pada beberapa thread untuk peningkatan kinerja.
+Apa itu execution policies?
+Execution policies menspesifikasikan eksekusi algoritma sequential, parallel, atau vectorized.
+Bagaimana cara menggunakan reduce?
+Reduce menggabungkan elemen range menggunakan operasi biner (sum generalisasi).
+Apa itu transform_reduce?
+Transform-reduce menerapkan transformasi lalu reduksi dalam satu pass.
+Bisakah kamu jelaskan exclusive_scan?
+Exclusive scan menghitung prefix sums tidak termasuk elemen saat ini.
+Apa itu inclusive_scan?
+Inclusive scan menghitung prefix sums termasuk elemen saat ini.
+Bagaimana cara menggunakan adjacent_difference?
+Adjacent difference menghitung perbedaan antara elemen berturut-turut.
+Apa itu iota?
+Iota mengisi range dengan nilai meningkat secara berurutan.
+Bisakah kamu jelaskan partition_point?
+Partition point menemukan elemen pertama yang tidak memenuhi predicate.
+Apa itu sample algorithm?
+Sample memilih subset acak elemen dari range.
+Bagaimana cara menggunakan clamp?
+Clamp membatasi nilai agar berada dalam batas yang ditentukan.
+Apa itu gcd dan lcm?
+GCD dan LCM menghitung greatest common divisor dan least common multiple.
+Bisakah kamu jelaskan bitwise operations?
+Bitwise operations memanipulasi bit individual untuk optimasi low-level.
+Apa itu popcount?
+Popcount menghitung jumlah bit set dalam integer secara efisien.
+Bagaimana cara menggunakan rotates?
+Operasi Rotate menggeser bit secara melingkar kiri atau kanan.
+Apa itu endian utilities?
+Endian utilities mengonversi antara host dan network byte orders.
+Bisakah kamu jelaskan bit_cast?
+bit_cast menafsirkan ulang bit satu tipe sebagai tipe lain tanpa konversi.
+Apa itu hardware_destructive_interference_size?
+Konstanta ukuran cache line untuk menghindari false sharing dalam kode konkuren.
+Bagaimana cara menggunakan launder?
+Launder memperoleh pointer ke objek setelah placement-new di storage yang sama.
+Apa itu assume_aligned?
+assume_aligned memberi hint compiler tentang alignment pointer untuk optimasi.
+Bisakah kamu jelaskan source_location?
+source_location menangkap file, baris, kolom, dan nama fungsi.
+Apa itu is_constant_evaluated?
+Mendeteksi apakah kode berjalan dalam konteks evaluasi konstan.
+Bagaimana cara menggunakan destroy_at?
+destroy_at secara eksplisit memanggil destructor untuk objek di lokasi tertentu.
+Apa itu construct_at?
+construct_at mengonstruksi objek di lokasi memori tertentu.
+Bisakah kamu jelaskan pointer_traits?
+pointer_traits menyediakan interface seragam untuk tipe seperti pointer.
+Apa itu allocator_traits?
+allocator_traits mengadaptasi allocator untuk memenuhi persyaratan container.
+Bagaimana cara mengimplementasikan scoped_allocator?
+Scoped allocator mempropagasikan allocator ke container bersarang secara otomatis.
+Apa itu pmr?
+PMR (Polymorphic Memory Resource) menyediakan allocator yang dipilih runtime.
+Bisakah kamu jelaskan monotonic_buffer_resource?
+Monotonic buffer mengalokasikan secara berurutan dari buffer tanpa dealokasi.
+Apa itu synchronized_pool_resource?
+Synchronized pool menyediakan alokasi pooled thread-safe.
+Bagaimana cara menggunakan unsynchronized_pool_resource?
+Unsynchronized pool menawarkan alokasi lebih cepat tanpa thread safety.
+Apa itu null_memory_resource?
+Null resource melempar exception pada alokasi untuk menguji allocator awareness.
+Bisakah kamu jelaskan stacktrace?
+Stacktrace menangkap call stack saat ini untuk debugging dan logging.
+Apa itu basic_stacktrace?
+Basic stacktrace menyimpan informasi frame tanpa simbol.
+Bagaimana cara menggunakan stacked_trace?
+Stacked trace mengumpulkan stacktraces di beberapa titik.
+Apa itu demangle?
+Demangle mengonversi nama simbol mangled ke bentuk yang dapat dibaca manusia.
+Bisakah kamu jelaskan reflection?
+Reflection menyediakan introspection compile-time dari tipe dan anggota.
+Apa itu metaobject protocol?
+MOP mengekspos internals compiler untuk metaprogramming tingkat lanjut.
+Bagaimana cara menggunakan value reflection?
+Value reflection mengambil nilai konstan compile-time.
+Apa itu operator reflection?
+Operator reflection menanyakan properti operator dan ekspresi.
+Bisakah kamu jelaskan pattern matching?
+Pattern matching mendekonstruksi nilai dan mencocokkan dengan pola.
+Apa itu algebraic_data_types?
+ADT menggabungkan sum dan product types untuk sistem tipe ekspresif.
+Bagaimana cara menggunakan match statement?
+Match statements memilih cabang berdasarkan pola nilai.
+Apa itu exhaustiveness checking?
+Compiler memverifikasi semua kemungkinan kasus ditangani dalam pattern matching.
+Bisakah kamu jelaskan contracts syntax?
+Contract syntax menyediakan pre/post conditions dan assertions standar.
+Apa itu deducing_this?
+Deducing this memungkinkan parameter self eksplisit dengan tipe deduced.
+Bagaimana cara menggunakan explicit_object_parameter?
+Explicit object parameters memungkinkan kustomisasi metode tingkat lanjut.
+Apa itu forward_like?
+forward_like casts berdasarkan value category dari ekspresi lain.
+Bisakah kamu jelaskan invoke_r?
+invoke_r invokes callable dengan konversi return type yang ditentukan.
+Apa itu apply?
+apply calls function dengan argumen dari tuple atau pair.
+Bagaimana cara menggunakan make_from_tuple?
+make_from_tuple mengonstruksi objek dari elemen tuple sebagai argumen.
+Apa itu tuple_element?
+tuple_element mengakses tipe elemen spesifik dalam tuple.
+Bisakah kamu jelaskan structured_bindings_detail?
+Structured bindings menguraikan tuples, pairs, dan aggregates.
+Apa itu if_constexpr_else?
+if constexpr dengan else menyediakan percabangan compile-time kedua arah.
+Bagaimana cara menggunakan constexpr_lambda?
+constexpr lambdas dapat dievaluasi pada compile time.
+Apa itu generic_lambda?
+Generic lambdas menggunakan parameter auto untuk callable polimorfik.
+Bisakah kamu jelaskan templated_lambda?
+Templated lambdas secara eksplisit menspesifikasikan parameter template.
+Bagaimana cara menggunakan capture_star_this?
+[*this] capture menyalin seluruh objek untuk penggunaan lambda.
+Apa itu mutable_lambda?
+Mutable lambdas memungkinkan modifikasi salinan variabel yang ditangkap.
+Bisakah kamu jelaskan noexcept_lambda?
+noexcept lambdas menjamin tidak melempar exception.
+Bagaimana cara menggunakan constexpr_if_in_lambda?
+constexpr if di dalam lambdas memungkinkan percabangan compile-time.
+Apa itu lambda_with_template_parameters?
+Lambdas dapat memiliki daftar parameter template eksplisit.
+Bisakah kamu jelaskan default_template_arguments_in_lambda?
+Lambdas mendukung argumen default untuk parameter template.
+Bagaimana cara menggunakan trailing_return_in_lambda?
+Trailing return types menspesifikasikan return lambda secara eksplisit.
+Apa itu lambda_in_unevaluated_context?
+Lambdas dalam decltype dan sizeof tidak menginstantiasi body.
+Bisakah kamu jelaskan lambda_storage_type?
+Lambda closure type menyimpan captures sebagai data members.
+Bagaimana cara menggunakan lambda_conversion_to_function_pointer?
+Captureless lambdas mengonversi ke function pointers secara otomatis.
+Apa itu lambda_stateless?
+Stateless lambdas memiliki closure type kosong yang dapat dikonversi ke function pointer.
+Bisakah kamu jelaskan lambda_inline?
+Inline lambdas menghindari storage dan diekspansi di call site.
+Bagaimana cara menggunakan lambda_constexpr_context?
+Lambdas dalam konteks constexpr harus memenuhi persyaratan constexpr.
+Apa itu lambda_immediate_invocation?
+Immediately invoked lambdas mengeksekusi dan membuang hasil.
+Bisakah kamu jelaskan lambda_generic_capture?
+Generic captures menggunakan auto untuk type deduction nilai yang ditangkap.
+Bagaimana cara menggunakan init_capture?
+Init captures menginisialisasi variabel yang ditangkap dengan ekspresi arbitrer.
+Apa itu perfect_forward_capture?
+Perfect forwarding mempertahankan value category dalam captures.
+Bisakah kamu jelaskan move_only_capture?
+Tipe Move-only dapat ditangkap dengan moving ke dalam lambda.
+Bagaimana cara menggunakan reference_capture_of_temporary?
+Referensi ke temporaries dalam captures memperpanjang lifetime dengan tepat.
+Apa itu lambda_deduction_guide?
+Deduction guides membantu infer argumen template lambda.
+Bisakah kamu jelaskan lambda_partial_application?
+Partial application memperbaiki beberapa argumen membuat callable baru.
+Bagaimana cara menggunakan lambda_currying?
+Currying mengubah fungsi multi-argumen menjadi rantai fungsi single-arg.
+Apa itu lambda_composition?
+Function composition menggabungkan lambdas menjadi pipeline.
+Bisakah kamu jelaskan lambda_monads?
+Pola Monad menyusun komputasi dengan konteks menggunakan lambdas.
+Bagaimana cara menggunakan lambda_applicative?
+Applicative functors menerapkan wrapped functions ke wrapped values.
+Apa itu lambda_functor?
+Pola Functor memetakan fungsi over konteks komputasi.
+Bisakah kamu jelaskan lambda_traversable?
+Traversable sequences dapat dipetakan dengan applicative effects.
+Bagaimana cara menggunakan lambda_foldable?
+Foldable structures dapat direduksi menjadi nilai tunggal.
+Apa itu lambda_zippable?
+Zippable menggabungkan beberapa struktur element-wise.
+Bisakah kamu jelaskan lambda_bifunctor?
+Bifunctor memetakan over kedua parameter tipe dari tipe bifunctorial.
+Bagaimana cara menggunakan lambda_profunctor?
+Profunctor contravariant di argumen pertama, covariant di argumen kedua.
+Apa itu lambda_arrow?
+Arrow abstraction untuk komputasi dengan input dan output.
+Bisakah kamu jelaskan lambda_category?
+Konsep Category theory diterapkan ke lambda calculus.
+Bagaimana cara menggunakan lambda_natural_transformation?
+Natural transformations mengonversi antara functors secara seragam.
+Apa itu lambda_yoneda?
+Yoneda lemma diterapkan ke representasi lambda.
+Bisakah kamu jelaskan lambda_continuation?
+Continuation-passing style menggunakan lambdas untuk control flow.
+Bagaimana cara menggunakan lambda_cps_transform?
+CPS transform mengonversi direct style ke continuation-passing.
+Apa itu lambda_delimited_cont?
+Delimited continuations menangkap konteks eksekusi parsial.
+Bisakah kamu jelaskan lambda_effect_handlers?
+Effect handlers mengintercept dan menangani computational effects.
+Bagaimana cara menggunakan lambda_algebraic_effects?
+Algebraic effects memisahkan signature effect dari handlers.
+Apa itu lambda_linear_types?
+Linear types melacak nilai single-use untuk keamanan sumber daya.
+Bisakah kamu jelaskan lambda_affine_types?
+Affine types memungkinkan penggunaan zero-or-one dari nilai.
+Bagaimana cara menggunakan lambda_relevant_types?
+Relevant types memerlukan setidaknya satu penggunaan nilai.
+Apa itu lambda_ordered_types?
+Ordered types menegakkan penggunaan exactly-once dalam urutan.
+Bisakah kamu jelaskan lambda_session_types?
+Session types menjelaskan protokol komunikasi.
+Bagaimana cara menggunakan lambda_dependent_types?
+Dependent types bergantung pada nilai runtime.
+Apa itu lambda_refinement_types?
+Refinement types menambahkan predikat ke tipe yang ada.
+Bisakah kamu jelaskan lambda_intersection_types?
+Intersection types menggabungkan beberapa kendala tipe.
+Bagaimana cara menggunakan lambda_union_types?
+Union types merepresentasikan nilai dari beberapa tipe alternatif.
+Apa itu lambda_recursive_types?
+Recursive types merujuk ke diri mereka sendiri dalam definisi.
+Bisakah kamu jelaskan lambda_isorecursive?
+Iso-recursive types memerlukan fold/unfold eksplisit.
+Bagaimana cara menggunakan lambda_equirecursive?
+Equi-recursive types sama dengan unfoldings mereka.
+Apa itu lambda_polymorphic_recursion?
+Polymorphic recursion menggunakan instantiasi tipe berbeda secara rekursif.
+Bisakah kamu jelaskan lambda_higher_rank?
+Higher-rank types mengkuantifikasi over type variables dalam argumen.
+Bagaimana cara menggunakan lambda_impredicative?
+Impredicative polymorphism memungkinkan instantiasi dengan tipe polimorfik.
+Apa itu lambda_existential_types?
+Existential types menyembunyikan tipe konkret di balik interface.
+Bisakah kamu jelaskan lambda_universal_types?
+Universal types bekerja untuk semua kemungkinan instantiasi tipe.
+Bagaimana cara menggunakan lambda_row_polymorphism?
+Row polymorphism menangani records extensible.
+Apa itu lambda_variant_polymorphism?
+Variant polymorphism menangani sums extensible.
+Bisakah kamu jelaskan lambda_effect_polymorphism?
+Effect polymorphism mengabstraksi over komputasi effectful.
+Bagaimana cara menggunakan lambda_gradual_typing?
+Gradual typing mencampur static dan dynamic typing.
+Apa itu lambda_blame_calculus?
+Blame calculus melacak tanggung jawab untuk error tipe.
+Bisakah kamu jelaskan lambda_reflection_types?
+Reflective types mengekspos struktur internal pada runtime.
+Bagaimana cara menggunakan lambda_quotation?
+Quotation menangkap kode sebagai data untuk metaprogramming.
+Apa itu lambda_splicing?
+Splicing menyisipkan quoted code kembali ke program.
+Bisakah kamu jelaskan lambda_hygienic_macros?
+Hygienic macros menghindari variable capture selama ekspansi.
+Bagaimana cara menggunakan lambda_macro_patterns?
+Pattern matching dalam definisi macro.
+Apa itu lambda_syntax_extension?
+Syntax extensions menambahkan konstruksi gramatikal baru.
+Bisakah kamu jelaskan embedded DSL dengan lambda?
+Embedded DSL dibuat dalam bahasa host menggunakan lambdas.

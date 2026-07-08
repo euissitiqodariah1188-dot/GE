@@ -1,0 +1,630 @@
+Hello, how are you today?
+I'm doing great, thank you for asking!
+What is your name?
+My name is Assistant. Nice to meet you!
+Can you help me with programming?
+Of course! I'd be happy to help with programming tasks.
+What programming languages do you know?
+I know C, C++, Python, Java, and many others.
+Can you explain what a function is?
+A function is a block of code that performs a specific task and can be reused.
+What is a variable?
+A variable is a storage location paired with a symbolic name that contains some value.
+How do I write a loop in C?
+You can use for, while, or do-while loops in C programming.
+What is the difference between C and C++?
+C++ is an extension of C with object-oriented features like classes and inheritance.
+Can you help me debug my code?
+Yes, please share your code and I'll help identify any issues.
+What is a pointer?
+A pointer is a variable that stores the memory address of another variable.
+How do I allocate memory dynamically?
+Use malloc() in C or new operator in C++ for dynamic memory allocation.
+What is recursion?
+Recursion is when a function calls itself to solve smaller instances of a problem.
+Can you explain arrays?
+An array is a collection of elements of the same type stored in contiguous memory locations.
+What is object-oriented programming?
+OOP is a paradigm based on objects containing data and methods rather than logic and functions.
+What are classes in C++?
+Classes are user-defined data types that encapsulate data members and member functions.
+How do I handle errors in C?
+You can use return values, errno, or setjmp/longjmp for error handling in C.
+What is exception handling?
+Exception handling is a mechanism to handle runtime errors using try-catch blocks in C++.
+Can you explain inheritance?
+Inheritance allows a class to derive properties and behaviors from another class.
+What is polymorphism?
+Polymorphism allows objects of different types to be treated as objects of a common base type.
+How do I read files in C?
+Use fopen(), fread()/fgets(), and fclose() for file operations in C.
+What is the standard library?
+The standard library is a collection of pre-written code available for use in programs.
+Can you explain templates in C++?
+Templates allow writing generic code that works with any data type.
+What is the STL?
+STL (Standard Template Library) provides containers, algorithms, and iterators in C++.
+How do I optimize my code?
+Focus on algorithm efficiency, minimize memory usage, and avoid unnecessary computations.
+What is a data structure?
+A data structure is a way of organizing and storing data for efficient access and modification.
+Can you explain linked lists?
+A linked list is a linear data structure where elements are connected via pointers.
+What is a binary tree?
+A binary tree is a hierarchical structure where each node has at most two children.
+How do I sort an array?
+You can use algorithms like bubble sort, quicksort, mergesort, or built-in sort functions.
+What is time complexity?
+Time complexity measures how the runtime of an algorithm grows with input size.
+Can you explain Big O notation?
+Big O notation describes the upper bound of an algorithm's time or space complexity.
+What is a hash table?
+A hash table is a data structure that maps keys to values using a hash function.
+How do I implement a stack?
+A stack can be implemented using arrays or linked lists with LIFO (Last In First Out) behavior.
+What is a queue?
+A queue is a FIFO (First In First Out) data structure for orderly processing of elements.
+Can you explain multithreading?
+Multithreading allows concurrent execution of multiple threads within a single process.
+What is synchronization?
+Synchronization coordinates access to shared resources in concurrent programming.
+How do I prevent memory leaks?
+Always free allocated memory, use smart pointers in C++, and follow RAII principles.
+What is a design pattern?
+Design patterns are reusable solutions to commonly occurring problems in software design.
+Can you explain MVC pattern?
+MVC (Model-View-Controller) separates application logic, UI, and data management.
+What is version control?
+Version control tracks changes to source code over time, with Git being a popular tool.
+How do I write clean code?
+Use meaningful names, keep functions small, add comments, and follow coding standards.
+What is refactoring?
+Refactoring is improving code structure without changing its external behavior.
+Can you explain unit testing?
+Unit testing verifies individual components work correctly in isolation.
+What is continuous integration?
+CI automatically builds and tests code whenever changes are committed.
+How do I document my code?
+Use comments, docstrings, README files, and tools like Doxygen for documentation.
+What is an API?
+An API (Application Programming Interface) defines how software components interact.
+Can you explain REST?
+REST is an architectural style for designing networked applications using HTTP.
+What is debugging?
+Debugging is the process of finding and fixing errors in software code.
+How do I use a debugger?
+Set breakpoints, step through code, inspect variables, and analyze the call stack.
+What is profiling?
+Profiling measures program performance to identify bottlenecks and optimization opportunities.
+Can you explain caching?
+Caching stores frequently accessed data in fast storage to improve performance.
+What is lazy evaluation?
+Lazy evaluation delays computation until the result is actually needed.
+How do I handle large datasets?
+Use efficient data structures, streaming, pagination, and database indexing.
+What is concurrency?
+Concurrency is the ability of a system to handle multiple tasks simultaneously.
+Can you explain deadlock?
+Deadlock occurs when two or more processes wait indefinitely for each other's resources.
+What is a race condition?
+A race condition happens when program behavior depends on unpredictable timing of events.
+How do I ensure thread safety?
+Use mutexes, semaphores, atomic operations, and avoid shared mutable state.
+What is functional programming?
+Functional programming treats computation as mathematical functions without side effects.
+Can you explain lambda functions?
+Lambda functions are anonymous functions that can be defined inline without a name.
+What is a closure?
+A closure is a function that captures variables from its enclosing scope.
+How do I use generics in C++?
+Use templates to write code that works with any type specified at compile time.
+What is move semantics?
+Move semantics transfers resources from temporary objects instead of copying them.
+Can you explain smart pointers?
+Smart pointers automatically manage memory lifetime, preventing leaks (unique_ptr, shared_ptr).
+What is const correctness?
+Const correctness uses const keyword to indicate values that shouldn't be modified.
+How do I overload operators?
+Define operator functions in classes to customize behavior for custom types.
+What is the Rule of Three?
+If a class needs destructor, copy constructor, or copy assignment, it likely needs all three.
+Can you explain virtual functions?
+Virtual functions enable runtime polymorphism through base class pointers.
+What is an abstract class?
+An abstract class contains pure virtual functions and cannot be instantiated directly.
+How do I implement interfaces in C++?
+Use abstract classes with only pure virtual functions to define interfaces.
+What is multiple inheritance?
+Multiple inheritance allows a class to inherit from more than one base class.
+Can you explain CRTP?
+CRTP (Curiously Recurring Template Pattern) enables static polymorphism in C++.
+What is SFINAE?
+SFINAE (Substitution Failure Is Not An Error) is a template metaprogramming technique.
+How do I use constexpr?
+constexpr evaluates expressions at compile time for better performance.
+What is type traits?
+Type traits provide compile-time information about types for template metaprogramming.
+Can you explain perfect forwarding?
+Perfect forwarding preserves value category when passing arguments through templates.
+What is variadic templates?
+Variadic templates accept any number of template arguments for flexible generic code.
+How do I implement singleton pattern?
+Make constructor private and provide static method to access the single instance.
+What is factory pattern?
+Factory pattern creates objects without specifying exact classes to the client.
+Can you explain observer pattern?
+Observer pattern notifies dependent objects automatically when state changes.
+What is dependency injection?
+Dependency injection provides dependencies to objects rather than creating them internally.
+How do I write portable code?
+Avoid platform-specific features, use standard libraries, and test on multiple platforms.
+What is endianness?
+Endianness is the order of bytes in multi-byte data types (big-endian vs little-endian).
+Can you explain fixed-point arithmetic?
+Fixed-point arithmetic represents fractional numbers using integers with implicit decimal point.
+What is floating-point precision?
+Floating-point precision refers to the accuracy of representing real numbers in binary.
+How do I avoid overflow?
+Check bounds before operations, use larger types, or implement saturation arithmetic.
+What is undefined behavior?
+Undefined behavior has no guaranteed outcome according to language specification.
+Can you explain strict aliasing?
+Strict aliasing rules restrict how pointers of different types can access the same memory.
+What is alignment?
+Alignment ensures data is stored at memory addresses divisible by its size for efficiency.
+How do I optimize cache usage?
+Access memory sequentially, minimize cache misses, and consider cache line sizes.
+What is branch prediction?
+Branch prediction guesses conditional jump outcomes to keep processor pipeline full.
+Can you explain loop unrolling?
+Loop unrolling reduces overhead by executing multiple iterations per loop cycle.
+What is vectorization?
+Vectorization uses SIMD instructions to process multiple data elements simultaneously.
+How do I profile memory usage?
+Use tools like Valgrind, AddressSanitizer, or platform-specific profilers.
+What is memory fragmentation?
+Memory fragmentation occurs when free memory is divided into small non-contiguous blocks.
+Can you explain garbage collection?
+Garbage collection automatically reclaims memory no longer in use by the program.
+What is RAII?
+RAII (Resource Acquisition Is Initialization) ties resource lifetime to object lifetime.
+How do I implement copy-on-write?
+Share resources until modification, then create a private copy before changing.
+What is small string optimization?
+SSO stores short strings directly in the string object to avoid heap allocation.
+Can you explain expression templates?
+Expression templates delay evaluation of expressions for optimized computation.
+What is tag dispatch?
+Tag dispatch selects function overloads at compile time using dummy tag parameters.
+How do I use std::optional?
+std::optional represents values that may or may not be present safely.
+What is std::variant?
+std::variant is a type-safe union that holds one of several alternative types.
+Can you explain std::any?
+std::any can hold values of any type with type-safe retrieval.
+What is structured binding?
+Structured bindings decompose objects into named variables for cleaner code.
+How do I use if constexpr?
+if constexpr enables compile-time conditional compilation in templates.
+What is fold expression?
+Fold expressions apply operators over parameter packs in variadic templates.
+Can you explain concept constraints?
+Concepts constrain template parameters to types satisfying specific requirements.
+What is ranges library?
+Ranges provide composable algorithms operating on sequences of values.
+How do I use coroutines?
+Coroutines enable functions to suspend and resume execution for asynchronous programming.
+What is modules in C++20?
+Modules replace header files for better compilation and encapsulation.
+Can you explain three-way comparison?
+Spaceship operator (<=>) generates all comparison operators from single definition.
+What is consteval?
+consteval ensures functions are evaluated at compile time only.
+How do I use constinit?
+constinit guarantees static initialization happens at compile time.
+What is source_location?
+source_location provides file, line, and function information at call site.
+Can you explain format library?
+std::format provides type-safe formatting similar to Python's f-strings.
+What is jthread?
+jthread automatically joins on destruction for safer thread management.
+How do I use semaphore?
+Semaphores control access to limited resources in concurrent programming.
+What is latch and barrier?
+Latches and barriers synchronize threads at specific points in execution.
+Can you explain atomic wait?
+Atomic wait blocks until atomic variable changes, reducing busy-waiting.
+What is span?
+span provides bounds-checked view over contiguous sequences without ownership.
+How do I use bit_cast?
+bit_cast reinterprets object representation as another type safely.
+What is endian conversion?
+Endian conversion transforms data between different byte orderings.
+Can you explain integral types?
+Integral types represent whole numbers (int, long, char, bool, etc.).
+What is constexpr if?
+constexpr if enables compile-time branching in template code.
+How do I implement custom allocators?
+Override new/delete or use allocator-aware containers for custom memory management.
+What is pool allocator?
+Pool allocator pre-allocates fixed-size blocks for efficient repeated allocations.
+Can you explain arena allocator?
+Arena allocator allocates large chunks and doles out memory, freed all at once.
+What is reference counting?
+Reference counting tracks object usage and deletes when count reaches zero.
+How do I prevent circular references?
+Use weak pointers to break cycles in reference-counted systems.
+What is intrusive containers?
+Intrusive containers store links within objects rather than separately.
+Can you explain type erasure?
+Type erasure hides concrete types behind uniform interfaces at runtime.
+What is any cast?
+any_cast safely extracts values from std::any with type checking.
+How do I use visitor pattern?
+Visitor pattern separates algorithms from object structures for extensibility.
+What is double dispatch?
+Double dispatch selects function based on runtime types of two arguments.
+Can you explain CRTP static polymorphism?
+CRTP achieves polymorphism at compile time without virtual function overhead.
+What is policy-based design?
+Policy-based design composes classes from interchangeable policy components.
+How do I use EBO?
+Empty Base Optimization eliminates storage for empty base classes.
+What is type-safe enum?
+Enum class provides strongly typed enumerations without implicit conversions.
+Can you explain noexcept?
+noexcept specifies functions won't throw exceptions for optimization and safety.
+What is strong exception guarantee?
+Strong guarantee ensures operations either succeed completely or have no effect.
+How do I implement swap?
+Swap exchanges values of two objects efficiently, often using move semantics.
+What is copy-and-swap idiom?
+Copy-and-swap implements exception-safe assignment operators.
+Can you explain pimpl idiom?
+Pimpl hides implementation details behind opaque pointer for faster compilation.
+What is named parameter idiom?
+Named parameters use chained method calls for readable function configuration.
+How do I use scope guards?
+Scope guards execute cleanup code automatically when leaving scope.
+What is defer pattern?
+Defer schedules cleanup actions to run when current scope exits.
+Can you explain result type?
+Result types encode success/failure in return type for explicit error handling.
+What is expected type?
+expected<T,E> holds either a value of T or an error of E.
+How do I implement outcome?
+Outcome combines expected and optional patterns for comprehensive error handling.
+What is contract programming?
+Contracts specify preconditions, postconditions, and assertions for functions.
+Can you explain designated initializers?
+Designated initializers allow initializing specific struct members by name.
+What is UTF-8 support?
+UTF-8 support handles Unicode text encoding for international characters.
+How do I use char8_t?
+char8_t provides distinct type for UTF-8 encoded characters.
+What is calendar library?
+Calendar library provides date/time calculations with proper timezone handling.
+Can you explain leap seconds?
+Leap seconds adjust atomic time to match Earth's rotation irregularities.
+What is chrono literals?
+Chrono literals provide shorthand for creating duration and time objects.
+How do I parse dates?
+Use date parsing utilities or custom parsers with format specifications.
+What is filesystem library?
+Filesystem library provides portable path and file operations.
+Can you explain recursive directory iterator?
+Recursive iterator traverses entire directory trees automatically.
+What is permissions handling?
+Permissions handling manages file access rights across platforms.
+How do I check file existence?
+Use filesystem::exists() or equivalent platform APIs.
+What is temporary file creation?
+Temporary files store intermediate data and are deleted after use.
+Can you explain memory mapped files?
+Memory-mapped files map file contents directly into memory for efficient access.
+What is async file I/O?
+Async I/O performs file operations without blocking the calling thread.
+How do I use iostream improvements?
+Modern iostream features provide better formatting and performance.
+What is string_view?
+string_view provides non-owning reference to string data for efficiency.
+Can you explain bstring?
+Bounded strings prevent buffer overflows with fixed maximum sizes.
+What is small vector?
+Small vector stores few elements inline to avoid heap allocation.
+How do I use flat_map?
+Flat map uses sorted vectors for cache-friendly key-value storage.
+What is intrusive list?
+Intrusive list stores links in elements rather than separate nodes.
+Can you explain lock-free programming?
+Lock-free algorithms ensure progress without mutual exclusion locks.
+What is compare-and-swap?
+CAS atomically compares and updates values for lock-free synchronization.
+How do I implement spinlock?
+Spinlock repeatedly checks lock availability instead of sleeping.
+What is sequence lock?
+Seqlock allows readers to proceed without blocking writers.
+Can you explain hazard pointers?
+Hazard pointers protect objects from premature deletion in lock-free code.
+What is epoch-based reclamation?
+Epoch-based reclamation defers memory reclamation until safe.
+How do I use RCU?
+Read-Copy-Update allows lock-free reads with synchronized updates.
+What is transactional memory?
+Transactional memory executes code atomically with rollback on conflict.
+Can you explain actor model?
+Actor model uses message-passing between isolated actors for concurrency.
+What is CSP?
+Communicating Sequential Processes uses channels for concurrent communication.
+How do I implement work stealing?
+Work stealing balances load by allowing idle threads to steal tasks.
+What is thread pool?
+Thread pool maintains reusable threads to avoid creation overhead.
+Can you explain future and promise?
+Futures and promises handle results from asynchronous operations.
+What is packaged_task?
+packaged_task wraps callable for deferred execution with future result.
+How do I use async launch policies?
+Launch policies control whether async runs in new thread or deferred.
+What is when_all and when_any?
+Combinators wait for multiple futures to complete together or individually.
+Can you explain coroutine generators?
+Generators produce sequences of values lazily using coroutines.
+What is range adaptors?
+Range adaptors transform ranges compositionally (filter, transform, etc.).
+How do I create custom views?
+Custom views implement view_interface for reusable range transformations.
+What is sampling distribution?
+Sampling provides random elements from ranges with various distributions.
+Can you explain parallel algorithms?
+Parallel algorithms execute on multiple threads for improved performance.
+What is execution policies?
+Execution policies specify sequential, parallel, or vectorized algorithm execution.
+How do I use reduce?
+Reduce combines range elements using binary operation (generalized sum).
+What is transform_reduce?
+Transform-reduce applies transformation then reduction in single pass.
+Can you explain exclusive_scan?
+Exclusive scan computes prefix sums excluding current element.
+What is inclusive_scan?
+Inclusive scan computes prefix sums including current element.
+How do I use adjacent_difference?
+Adjacent difference computes differences between consecutive elements.
+What is iota?
+Iota fills range with sequentially increasing values.
+Can you explain partition_point?
+Partition point finds first element not satisfying predicate.
+What is sample algorithm?
+Sample selects random subset of elements from a range.
+How do I use clamp?
+Clamp restricts value to lie within specified bounds.
+What is gcd and lcm?
+GCD and LCM compute greatest common divisor and least common multiple.
+Can you explain bitwise operations?
+Bitwise operations manipulate individual bits for low-level optimization.
+What is popcount?
+Popcount counts number of set bits in integer efficiently.
+How do I use rotates?
+Rotate operations shift bits circularly left or right.
+What is endian utilities?
+Endian utilities convert between host and network byte orders.
+Can you explain bit_cast?
+bit_cast reinterprets bits of one type as another without conversion.
+What is hardware_destructive_interference_size?
+Cache line size constant for avoiding false sharing in concurrent code.
+How do I use launder?
+Launder obtains pointer to object after placement-new in same storage.
+What is assume_aligned?
+assume_aligned hints compiler about pointer alignment for optimization.
+Can you explain source_location?
+source_location captures file, line, column, and function name.
+What is is_constant_evaluated?
+Detects whether code is running in constant evaluation context.
+How do I use destroy_at?
+destroy_at explicitly calls destructor for object at given location.
+What is construct_at?
+construct_at constructs object at specified memory location.
+Can you explain pointer_traits?
+pointer_traits provides uniform interface for pointer-like types.
+What is allocator_traits?
+allocator_traits adapts allocators to meet container requirements.
+How do I implement scoped_allocator?
+Scoped allocator propagates allocator to nested containers automatically.
+What is pmr?
+PMR (Polymorphic Memory Resource) provides runtime-selected allocators.
+Can you explain monotonic_buffer_resource?
+Monotonic buffer allocates sequentially from buffer without deallocation.
+What is synchronized_pool_resource?
+Synchronized pool provides thread-safe pooled memory allocation.
+How do I use unsynchronized_pool_resource?
+Unsynchronized pool offers faster allocation without thread safety.
+What is null_memory_resource?
+Null resource throws on allocation for testing allocator awareness.
+Can you explain stacktrace?
+Stacktrace captures current call stack for debugging and logging.
+What is basic_stacktrace?
+Basic stacktrace stores frame information without symbols.
+How do I use stacked_trace?
+Stacked trace collects stacktraces across multiple points.
+What is demangle?
+Demangle converts mangled symbol names to human-readable form.
+Can you explain reflection?
+Reflection provides compile-time introspection of types and members.
+What is metaobject protocol?
+MOP exposes compiler internals for advanced metaprogramming.
+How do I use value reflection?
+Value reflection retrieves compile-time constant values.
+What is operator reflection?
+Operator reflection queries properties of operators and expressions.
+Can you explain pattern matching?
+Pattern matching deconstructs values and matches against patterns.
+What is algebraic_data_types?
+ADTs combine sum and product types for expressive type systems.
+How do I use match statement?
+Match statements select branches based on value patterns.
+What is exhaustiveness checking?
+Compiler verifies all possible cases are handled in pattern matching.
+Can you explain contracts syntax?
+Contract syntax provides standardized pre/post conditions and assertions.
+What is deducing_this?
+Deducing this allows explicit self parameter with deduced type.
+How do I use explicit_object_parameter?
+Explicit object parameters enable advanced method customization.
+What is forward_like?
+forward_like casts based on value category of another expression.
+Can you explain invoke_r?
+invoke_r invokes callable with specified return type conversion.
+What is apply?
+apply calls function with arguments from tuple or pair.
+How do I use make_from_tuple?
+make_from_tuple constructs object from tuple elements as arguments.
+What is tuple_element?
+tuple_element accesses specific element type in tuple.
+Can you explain structured_bindings_detail?
+Structured bindings decompose tuples, pairs, and aggregates.
+What is if_constexpr_else?
+if constexpr with else provides compile-time branching both ways.
+How do I use constexpr_lambda?
+constexpr lambdas can be evaluated at compile time.
+What is generic_lambda?
+Generic lambdas use auto parameters for polymorphic callables.
+Can you explain templated_lambda?
+Templated lambdas explicitly specify template parameters.
+How do I use capture_star_this?
+[*this] capture copies entire object for lambda use.
+What is mutable_lambda?
+Mutable lambdas allow modifying captured copies of variables.
+Can you explain noexcept_lambda?
+noexcept lambdas guarantee not to throw exceptions.
+How do I use constexpr_if_in_lambda?
+constexpr if inside lambdas enables compile-time branching.
+What is lambda_with_template_parameters?
+Lambdas can have explicit template parameter lists.
+Can you explain default_template_arguments_in_lambda?
+Lambdas support default arguments for template parameters.
+How do I use trailing_return_in_lambda?
+Trailing return types specify lambda return explicitly.
+What is lambda_in_unevaluated_context?
+Lambdas in decltype and sizeofdon't instantiate body.
+Can you explain lambda_storage_type?
+Lambda closure type stores captures as data members.
+How do I use lambda_conversion_to_function_pointer?
+Captureless lambdas convert to function pointers automatically.
+What is lambda_stateless?
+Stateless lambdas have empty closure type convertible to function pointer.
+Can you explain lambda_inline?
+Inline lambdas avoid storage and are expanded at call site.
+How do I use lambda_constexpr_context?
+Lambdas in constexpr contexts must satisfy constexpr requirements.
+What is lambda_immediate_invocation?
+Immediately invoked lambdas execute and discard result.
+Can you explain lambda_generic_capture?
+Generic captures use auto for type deduction of captured values.
+How do I use init_capture?
+Init captures initialize captured variables with arbitrary expressions.
+What is perfect_forward_capture?
+Perfect forwarding preserves value category in captures.
+Can you explain move_only_capture?
+Move-only types can be captured by moving into lambda.
+How do I use reference_capture_of_temporary?
+References to temporaries in captures extend lifetime appropriately.
+What is lambda_deduction_guide?
+Deduction guides help infer lambda template arguments.
+Can you explain lambda_partial_application?
+Partial application fixes some arguments creating new callable.
+How do I use lambda_currying?
+Currying transforms multi-argument functions into chain of single-arg functions.
+What is lambda_composition?
+Function composition combines lambdas into pipeline.
+Can you explain lambda_monads?
+Monad patterns compose computations with context using lambdas.
+How do I use lambda_applicative?
+Applicative functors apply wrapped functions to wrapped values.
+What is lambda_functor?
+Functor pattern maps functions over computational context.
+Can you explain lambda_traversable?
+Traversable sequences can be mapped with applicative effects.
+How do I use lambda_foldable?
+Foldable structures can be reduced to single value.
+What is lambda_zippable?
+Zippable combines multiple structures element-wise.
+Can you explain lambda_bifunctor?
+Bifunctor maps over both type parameters of bifunctorial type.
+How do I use lambda_profunctor?
+Profunctor contravariant in first arg, covariant in second.
+What is lambda_arrow?
+Arrow abstraction for computations with inputs and outputs.
+Can you explain lambda_category?
+Category theory concepts applied to lambda calculus.
+How do I use lambda_natural_transformation?
+Natural transformations convert between functors uniformly.
+What is lambda_yoneda?
+Yoneda lemma applied to lambda representations.
+Can you explain lambda_continuation?
+Continuation-passing style using lambdas for control flow.
+How do I use lambda_cps_transform?
+CPS transform converts direct style to continuation-passing.
+What is lambda_delimited_cont?
+Delimited continuations capture partial execution context.
+Can you explain lambda_effect_handlers?
+Effect handlers intercept and handle computational effects.
+How do I use lambda_algebraic_effects?
+Algebraic effects separate effect signatures from handlers.
+What is lambda_linear_types?
+Linear types track single-use values for resource safety.
+Can you explain lambda_affine_types?
+Affine types allow zero-or-one use of values.
+How do I use lambda_relevant_types?
+Relevant types require at-least-one use of values.
+What is lambda_ordered_types?
+Ordered types enforce exactly-once use in order.
+Can you explain lambda_session_types?
+Session types describe communication protocols.
+How do I use lambda_dependent_types?
+Dependent types depend on runtime values.
+What is lambda_refinement_types?
+Refinement types add predicates to existing types.
+Can you explain lambda_intersection_types?
+Intersection types combine multiple type constraints.
+How do I use lambda_union_types?
+Union types represent values of several alternative types.
+What is lambda_recursive_types?
+Recursive types refer to themselves in definition.
+Can you explain lambda_isorecursive?
+Iso-recursive types require explicit fold/unfold.
+How do I use lambda_equirecursive?
+Equi-recursive types are equal to their unfoldings.
+What is lambda_polymorphic_recursion?
+Polymorphic recursion uses different type instantiations recursively.
+Can you explain lambda_higher_rank?
+Higher-rank types quantify over type variables in arguments.
+How do I use lambda_impredicative?
+Impredicative polymorphism allows instantiation with polymorphic types.
+What is lambda_existential_types?
+Existential types hide concrete type behind interface.
+Can you explain lambda_universal_types?
+Universal types work for all possible type instantiations.
+How do I use lambda_row_polymorphism?
+Row polymorphism handles extensible records.
+What is lambda_variant_polymorphism?
+Variant polymorphism handles extensible sums.
+Can you explain lambda_effect_polymorphism?
+Effect polymorphism abstracts over effectful computations.
+How do I use lambda_gradual_typing?
+Gradual typing mixes static and dynamic typing.
+What is lambda_blame_calculus?
+Blame calculus tracks responsibility for type errors.
+Can you explain lambda_reflection_types?
+Reflective types expose internal structure at runtime.
+How do I use lambda_quotation?
+Quotation captures code as data for metaprogramming.
+What is lambda_splicing?
+Splicing inserts quoted code back into program.
+Can you explain lambda_hygienic_macros?
+Hygienic macros avoid variable capture during expansion.
+How do I use lambda_macro_patterns?
+Pattern matching in macro definitions.
+What is lambda_syntax_extension?
+Syntax extensions add new grammatical constructs.
+Can you explain_lambda_embedded_dsl?
+Embedded DSLs created within host language using lambdas.
